@@ -1,6 +1,5 @@
 class Solution {
     public int finalValueAfterOperations(String[] operations) {
-
         int x = 0;
         String s;
         for(String val: operations)
@@ -19,6 +18,6 @@ class Solution {
             
         }
           return x;
-       
+        
     }
 }
