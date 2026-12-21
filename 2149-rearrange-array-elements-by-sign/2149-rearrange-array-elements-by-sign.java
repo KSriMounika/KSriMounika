@@ -17,11 +17,11 @@ class Solution {
 
 
         }
-        int k=0;
+        
         for(int i=0; i<nums.length/2; i++)
         {
-            nums[k++] = p.get(i);
-            nums[k++] = n.get(i);
+            nums[2*i] = p.get(i);
+            nums[2*i+1] = n.get(i);
         }
         return nums;
     }
